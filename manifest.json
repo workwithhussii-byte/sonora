@@ -1,0 +1,10 @@
+{
+  "name": "SONORA — Your Music Space",
+  "short_name": "SONORA",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#090b0a",
+  "theme_color": "#090b0a",
+  "description": "Your personal, ad-free local music player.",
+  "icons": [{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
